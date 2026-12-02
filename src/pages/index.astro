@@ -1,11 +1,13 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+	import "../styles/global.css"
+	import { Image, Picture } from 'astro:assets'
+	import Layout from '../layouts/Layout.astro'
+	import image from '../assets/bg_home.jpg'
 ---
-
-<Layout>
-	<Welcome />
+<Layout
+	title='inicio'
+	>
+	<h1 class="text-6xl">Hola  Mundo en Astro</h1>
+	<a href="/nosotros">Ir a nosotros</a>
+	<Picture src={image} alt="image bg" formats={['avif', 'webp', 'jpg']} />
 </Layout>
